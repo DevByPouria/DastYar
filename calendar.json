@@ -1,117 +1,7 @@
 {
-  "scraped_at": "2026-12-02T07:41:18.828513",
-  "count": 44,
+  "scraped_at": "2026-12-03T09:59:22.361894",
+  "count": 33,
   "events": [
-    {
-      "date": "2026-12-02",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Unemployment Rate",
-      "actual": "",
-      "forecast": "6.5%",
-      "previous": "6.5%"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "10:05am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "MPC Member Mann Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-02",
-      "time": "12:30am",
-      "currency": "AUD",
-      "impact": "high",
-      "title": "GDP q/q",
-      "actual": "",
-      "forecast": "0.5%",
-      "previous": "0.4%"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "1:15pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "ADP Non-Farm Employment Change",
-      "actual": "",
-      "forecast": "80K",
-      "previous": "86K"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "3:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Crude Oil Inventories",
-      "actual": "",
-      "forecast": "1.0M",
-      "previous": "1.1M"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "5:00am",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Consumer Confidence",
-      "actual": "",
-      "forecast": "34.6",
-      "previous": "35.0"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "7:30am",
-      "currency": "CHF",
-      "impact": "high",
-      "title": "CPI m/m",
-      "actual": "",
-      "forecast": "-0.2%",
-      "previous": "0.2%"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "7:45am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "French Gov Budget Balance",
-      "actual": "",
-      "forecast": "",
-      "previous": "-159.2B"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "8:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Spanish Unemployment Change",
-      "actual": "",
-      "forecast": "14.2K",
-      "previous": "43.1K"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "8:40am",
-      "currency": "EUR",
-      "impact": "medium",
-      "title": "ECB President Lagarde Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-02",
-      "time": "9:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Italian Monthly Unemployment Rate",
-      "actual": "",
-      "forecast": "6.3%",
-      "previous": "6.3%"
-    },
     {
       "date": "2026-12-03",
       "time": "10:00am",
@@ -229,7 +119,7 @@
       "impact": "low",
       "title": "Natural Gas Storage",
       "actual": "",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B"
     },
     {
