@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T03:07:37.252804",
+  "scraped_at": "2026-12-07T14:52:56.206334",
   "count": 103,
   "events": [
     {
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-12-07",
-      "time": "7:00am",
+      "time": "7:04am",
       "currency": "GBP",
       "impact": "low",
       "title": "Lloyds HPI m/m",
