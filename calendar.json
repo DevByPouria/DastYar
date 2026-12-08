@@ -1,10 +1,10 @@
 {
-  "scraped_at": "2026-12-08T04:05:53.482493",
-  "count": 82,
+  "scraped_at": "2026-12-08T16:23:27.651884",
+  "count": 83,
   "events": [
     {
       "date": "2026-12-08",
-      "time": "10:33am",
+      "time": "10:02am",
       "currency": "GBP",
       "impact": "low",
       "title": "10-y Bond Auction",
@@ -54,23 +54,23 @@
     },
     {
       "date": "2026-12-08",
-      "time": "1:15pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "ADP Weekly Employment Change",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-08",
-      "time": "1:16pm",
+      "time": "1:14pm",
       "currency": "USD",
       "impact": "low",
       "title": "ADP Weekly Employment Change",
       "actual": "",
       "forecast": "",
       "previous": "21.0K"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "1:15pm",
+      "currency": "USD",
+      "impact": "low",
+      "title": "ADP Weekly Employment Change",
+      "actual": "",
+      "forecast": "",
+      "previous": "16.5K"
     },
     {
       "date": "2026-12-08",
@@ -131,6 +131,16 @@
       "actual": "",
       "forecast": "120.4B",
       "previous": "105.3B"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "2:30pm",
+      "currency": "USD",
+      "impact": "medium",
+      "title": "Treasury Sec Bessent Speaks",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
     },
     {
       "date": "2026-12-08",
