@@ -1,227 +1,7 @@
 {
-  "scraped_at": "2026-12-07T14:52:56.206334",
-  "count": 103,
+  "scraped_at": "2026-12-08T04:05:53.482493",
+  "count": 82,
   "events": [
-    {
-      "date": "2026-12-07",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Final Employment Change q/q",
-      "actual": "",
-      "forecast": "0.0%",
-      "previous": "0.0%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Revised GDP q/q",
-      "actual": "",
-      "forecast": "0.4%",
-      "previous": "0.4%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:30am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "MPC Member Breeden Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:30am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "MPC Member Ramsden Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:30pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Average Cash Earnings y/y",
-      "actual": "",
-      "forecast": "3.8%",
-      "previous": "4.6%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:30pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Household Spending y/y",
-      "actual": "",
-      "forecast": "-2.3%",
-      "previous": "-6.8%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Bank Lending y/y",
-      "actual": "",
-      "forecast": "5.2%",
-      "previous": "5.2%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Current Account",
-      "actual": "",
-      "forecast": "2.31T",
-      "previous": "1.82T"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Final GDP Price Index y/y",
-      "actual": "",
-      "forecast": "2.4%",
-      "previous": "2.4%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Final GDP q/q",
-      "actual": "",
-      "forecast": "0.0%",
-      "previous": "0.0%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "12:29am",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "ANZ Job Advertisements m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "2.2%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "12:30am",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "ANZ Job Advertisements m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "4.1%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "1:30pm",
-      "currency": "EUR",
-      "impact": "high",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-07",
-      "time": "5:00am",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Leading Indicators",
-      "actual": "",
-      "forecast": "117.0%",
-      "previous": "116.4%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "7:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "German Factory Orders m/m",
-      "actual": "",
-      "forecast": "0.9%",
-      "previous": "4.4%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "7:04am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "Lloyds HPI m/m",
-      "actual": "",
-      "forecast": "0.2%",
-      "previous": "-0.6%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "8:00am",
-      "currency": "CHF",
-      "impact": "low",
-      "title": "Foreign Currency Reserves",
-      "actual": "",
-      "forecast": "",
-      "previous": "759B"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "8:00am",
-      "currency": "CHF",
-      "impact": "low",
-      "title": "Unemployment Rate",
-      "actual": "",
-      "forecast": "3.1%",
-      "previous": "3.1%"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "8:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Consumer Credit m/m",
-      "actual": "",
-      "forecast": "14.2B",
-      "previous": "27.8B"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "9:15am",
-      "currency": "GBP",
-      "impact": "medium",
-      "title": "BOE Gov Bailey Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-07",
-      "time": "9:30am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Sentix Investor Confidence",
-      "actual": "",
-      "forecast": "1.9",
-      "previous": "2.4"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "9:45pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "Manufacturing Sales q/q",
-      "actual": "",
-      "forecast": "",
-      "previous": "3.1%"
-    },
     {
       "date": "2026-12-08",
       "time": "10:33am",
@@ -239,7 +19,7 @@
       "impact": "low",
       "title": "NFIB Small Business Index",
       "actual": "",
-      "forecast": "98.3",
+      "forecast": "98.0",
       "previous": "97.8"
     },
     {
@@ -309,7 +89,7 @@
       "impact": "low",
       "title": "Revised Nonfarm Productivity q/q",
       "actual": "",
-      "forecast": "4.3%",
+      "forecast": "4.5%",
       "previous": "3.6%"
     },
     {
@@ -329,27 +109,27 @@
       "impact": "low",
       "title": "Trade Balance",
       "actual": "",
-      "forecast": "-119.4B",
+      "forecast": "-119.3B",
       "previous": "-105.0B"
     },
     {
       "date": "2026-12-08",
-      "time": "3:03am",
+      "time": "2:30am",
       "currency": "CNY",
       "impact": "low",
       "title": "Trade Balance",
       "actual": "",
-      "forecast": "745B",
+      "forecast": "810B",
       "previous": "713B"
     },
     {
       "date": "2026-12-08",
-      "time": "3:04am",
+      "time": "2:30am",
       "currency": "CNY",
       "impact": "low",
       "title": "USD-Denominated Trade Balance",
       "actual": "",
-      "forecast": "118.5B",
+      "forecast": "120.4B",
       "previous": "105.3B"
     },
     {
@@ -399,7 +179,7 @@
       "impact": "low",
       "title": "Economy Watchers Sentiment",
       "actual": "",
-      "forecast": "45.8",
+      "forecast": "45.7",
       "previous": "46.1"
     },
     {
@@ -439,7 +219,7 @@
       "impact": "low",
       "title": "French Trade Balance",
       "actual": "",
-      "forecast": "-6.9B",
+      "forecast": "-6.4B",
       "previous": "-7.3B"
     },
     {
@@ -448,6 +228,16 @@
       "currency": "USD",
       "impact": "low",
       "title": "API Weekly Statistical Bulletin",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "10:00am",
+      "currency": "GBP",
+      "impact": "low",
+      "title": "MPC Member Breeden Speaks",
       "actual": "",
       "forecast": "",
       "previous": ""
@@ -469,7 +259,7 @@
       "impact": "low",
       "title": "PPI y/y",
       "actual": "",
-      "forecast": "7.2%",
+      "forecast": "7.1%",
       "previous": "7.1%"
     },
     {
@@ -559,7 +349,7 @@
       "impact": "low",
       "title": "Existing Home Sales",
       "actual": "",
-      "forecast": "3.67B",
+      "forecast": "3.65B",
       "previous": "3.75M"
     },
     {
@@ -569,7 +359,7 @@
       "impact": "low",
       "title": "Final Wholesale Inventories m/m",
       "actual": "",
-      "forecast": "0.9%",
+      "forecast": "0.8%",
       "previous": "0.9%"
     },
     {
@@ -699,7 +489,7 @@
       "impact": "low",
       "title": "RICS House Price Balance",
       "actual": "",
-      "forecast": "-38%",
+      "forecast": "-37%",
       "previous": "-36%"
     },
     {
@@ -749,7 +539,7 @@
       "impact": "low",
       "title": "Unemployment Claims",
       "actual": "",
-      "forecast": "193K",
+      "forecast": "192K",
       "previous": "181K"
     },
     {
@@ -789,7 +579,7 @@
       "impact": "low",
       "title": "Federal Budget Balance",
       "actual": "",
-      "forecast": "",
+      "forecast": "-264.7B",
       "previous": "-404.1B"
     },
     {
@@ -874,10 +664,10 @@
     },
     {
       "date": "2026-12-11",
-      "time": "10:33am",
-      "currency": "EUR",
+      "time": "12:03am",
+      "currency": "AUD",
       "impact": "low",
-      "title": "Italian 10-y Bond Auction",
+      "title": "Mid-Year Economic and Fiscal Outlook",
       "actual": "",
       "forecast": "",
       "previous": ""
@@ -939,7 +729,7 @@
       "impact": "low",
       "title": "Construction Output m/m",
       "actual": "",
-      "forecast": "-0.4%",
+      "forecast": "-0.3%",
       "previous": "0.8%"
     },
     {
@@ -969,7 +759,7 @@
       "impact": "low",
       "title": "Industrial Production m/m",
       "actual": "",
-      "forecast": "0.0%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -979,7 +769,7 @@
       "impact": "low",
       "title": "Manufacturing Production m/m",
       "actual": "",
-      "forecast": "0.1%",
+      "forecast": "0.0%",
       "previous": "0.7%"
     },
     {
@@ -1019,7 +809,7 @@
       "impact": "low",
       "title": "Italian Industrial Production m/m",
       "actual": "",
-      "forecast": "-0.3%",
+      "forecast": "-0.2%",
       "previous": "1.2%"
     },
     {
