@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T02:21:32.475246",
+  "scraped_at": "2026-12-09T16:09:20.935289",
   "count": 59,
   "events": [
     {
@@ -119,7 +119,7 @@
       "impact": "low",
       "title": "Existing Home Sales",
       "actual": "",
-      "forecast": "3.65B",
+      "forecast": "3.65M",
       "previous": "3.75M"
     },
     {
