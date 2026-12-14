@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-14T04:14:06.117721",
-  "count": 129,
+  "scraped_at": "2026-12-14T22:06:25.449032",
+  "count": 128,
   "events": [
     {
       "date": "2026-12-14",
@@ -61,16 +61,6 @@
       "actual": "",
       "forecast": "1.9%",
       "previous": "1.8%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "medium",
-      "title": "Common CPI y/y",
-      "actual": "",
-      "forecast": "2.6%",
-      "previous": "2.5%"
     },
     {
       "date": "2026-12-14",
@@ -144,7 +134,7 @@
     },
     {
       "date": "2026-12-14",
-      "time": "9:03am",
+      "time": "9:02am",
       "currency": "CNY",
       "impact": "low",
       "title": "M2 Money Supply y/y",
@@ -154,7 +144,7 @@
     },
     {
       "date": "2026-12-14",
-      "time": "9:03am",
+      "time": "9:02am",
       "currency": "CNY",
       "impact": "low",
       "title": "New Loans",
@@ -169,7 +159,7 @@
       "impact": "low",
       "title": "Industrial Production m/m",
       "actual": "",
-      "forecast": "-0.3%",
+      "forecast": "-0.1%",
       "previous": "0.2%"
     },
     {
@@ -179,7 +169,7 @@
       "impact": "low",
       "title": "German ZEW Economic Sentiment",
       "actual": "",
-      "forecast": "31.2",
+      "forecast": "31.5",
       "previous": "35.6"
     },
     {
@@ -189,7 +179,7 @@
       "impact": "low",
       "title": "ZEW Economic Sentiment",
       "actual": "",
-      "forecast": "23.5",
+      "forecast": "23.3",
       "previous": "26.5"
     },
     {
@@ -239,7 +229,7 @@
       "impact": "low",
       "title": "Trade Balance",
       "actual": "",
-      "forecast": "-0.81T",
+      "forecast": "-0.78T",
       "previous": "-0.77T"
     },
     {
@@ -259,7 +249,7 @@
       "impact": "low",
       "title": "Housing Starts",
       "actual": "",
-      "forecast": "245K",
+      "forecast": "248K",
       "previous": "245K"
     },
     {
@@ -289,7 +279,7 @@
       "impact": "low",
       "title": "Wholesale Sales m/m",
       "actual": "",
-      "forecast": "-1.8%",
+      "forecast": "-1.7%",
       "previous": "0.7%"
     },
     {
@@ -309,7 +299,7 @@
       "impact": "high",
       "title": "PPI m/m",
       "actual": "",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -319,7 +309,7 @@
       "impact": "low",
       "title": "Empire State Manufacturing Index",
       "actual": "",
-      "forecast": "10.3",
+      "forecast": "10.4",
       "previous": "7.8"
     },
     {
@@ -329,7 +319,7 @@
       "impact": "low",
       "title": "Fixed Asset Investment ytd/y",
       "actual": "",
-      "forecast": "-8.3%",
+      "forecast": "-8.4%",
       "previous": "-8.1%"
     },
     {
@@ -339,7 +329,7 @@
       "impact": "low",
       "title": "Industrial Production y/y",
       "actual": "",
-      "forecast": "4.9%",
+      "forecast": "5.0%",
       "previous": "4.8%"
     },
     {
@@ -479,7 +469,7 @@
       "impact": "low",
       "title": "PPI m/m",
       "actual": "",
-      "forecast": "0.8%",
+      "forecast": "0.4%",
       "previous": "0.9%"
     },
     {
@@ -499,7 +489,7 @@
       "impact": "low",
       "title": "TIC Long-Term Purchases",
       "actual": "",
-      "forecast": "",
+      "forecast": "164.2B",
       "previous": "155.3B"
     },
     {
@@ -519,7 +509,7 @@
       "impact": "low",
       "title": "Current Account",
       "actual": "",
-      "forecast": "-9.30B",
+      "forecast": "-9.14B",
       "previous": "-1.67B"
     },
     {
@@ -529,7 +519,7 @@
       "impact": "low",
       "title": "Italian Trade Balance",
       "actual": "",
-      "forecast": "3.22B",
+      "forecast": "2.87B",
       "previous": "2.08B"
     },
     {
@@ -599,7 +589,7 @@
       "impact": "low",
       "title": "Capacity Utilization Rate",
       "actual": "",
-      "forecast": "76.8%",
+      "forecast": "76.7%",
       "previous": "76.4%"
     },
     {
@@ -639,7 +629,7 @@
       "impact": "low",
       "title": "Business Inventories m/m",
       "actual": "",
-      "forecast": "0.6%",
+      "forecast": "0.7%",
       "previous": "0.5%"
     },
     {
@@ -649,7 +639,7 @@
       "impact": "low",
       "title": "NAHB Housing Market Index",
       "actual": "",
-      "forecast": "25",
+      "forecast": "26",
       "previous": "25"
     },
     {
@@ -729,7 +719,7 @@
       "impact": "medium",
       "title": "French Flash Manufacturing PMI",
       "actual": "",
-      "forecast": "48.0",
+      "forecast": "47.9",
       "previous": "47.9"
     },
     {
@@ -759,7 +749,7 @@
       "impact": "medium",
       "title": "German Flash Services PMI",
       "actual": "",
-      "forecast": "54.7",
+      "forecast": "54.6",
       "previous": "54.0"
     },
     {
@@ -889,7 +879,7 @@
       "impact": "high",
       "title": "MPC Official Bank Rate Votes",
       "actual": "",
-      "forecast": "6-0-3",
+      "forecast": "5-0-4",
       "previous": "9-0-0"
     },
     {
@@ -909,7 +899,7 @@
       "impact": "high",
       "title": "Employment Change",
       "actual": "",
-      "forecast": "20.5K",
+      "forecast": "23.0K",
       "previous": "-43.5K"
     },
     {
@@ -949,7 +939,7 @@
       "impact": "low",
       "title": "Foreign Securities Purchases",
       "actual": "",
-      "forecast": "",
+      "forecast": "15.48B",
       "previous": "19.46B"
     },
     {
@@ -959,7 +949,7 @@
       "impact": "low",
       "title": "IPPI m/m",
       "actual": "",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -979,7 +969,7 @@
       "impact": "low",
       "title": "RMPI m/m",
       "actual": "",
-      "forecast": "-2.2%",
+      "forecast": "-2.3%",
       "previous": "-1.0%"
     },
     {
@@ -989,7 +979,7 @@
       "impact": "medium",
       "title": "Philly Fed Manufacturing Index",
       "actual": "",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3"
     },
     {
@@ -1049,7 +1039,7 @@
       "impact": "low",
       "title": "Pending Home Sales m/m",
       "actual": "",
-      "forecast": "1.0%",
+      "forecast": "-0.1%",
       "previous": "-4.7%"
     },
     {
@@ -1169,7 +1159,7 @@
       "impact": "low",
       "title": "Retail Sales m/m",
       "actual": "",
-      "forecast": "-1.2%",
+      "forecast": "-1.4%",
       "previous": "0.8%"
     },
     {
@@ -1179,7 +1169,7 @@
       "impact": "low",
       "title": "Current Account",
       "actual": "",
-      "forecast": "-324B",
+      "forecast": "-327B",
       "previous": "-246B"
     },
     {
@@ -1279,7 +1269,7 @@
       "impact": "medium",
       "title": "Retail Sales m/m",
       "actual": "",
-      "forecast": "-0.2%",
+      "forecast": "-0.3%",
       "previous": "0.7%"
     },
     {
