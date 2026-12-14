@@ -1,37 +1,7 @@
 {
-  "scraped_at": "2026-12-13T12:31:12.435567",
-  "count": 132,
+  "scraped_at": "2026-12-14T04:14:06.117721",
+  "count": 129,
   "events": [
-    {
-      "date": "2026-12-13",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Tankan Manufacturing Index",
-      "actual": "",
-      "forecast": "26",
-      "previous": "24"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Tankan Non-Manufacturing Index",
-      "actual": "",
-      "forecast": "35",
-      "previous": "35"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "9:30pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "BusinessNZ Services Index",
-      "actual": "",
-      "forecast": "",
-      "previous": "51.7"
-    },
     {
       "date": "2026-12-14",
       "time": "10:30pm",
