@@ -1,157 +1,7 @@
 {
-  "scraped_at": "2026-12-14T22:06:25.449032",
-  "count": 128,
+  "scraped_at": "2026-12-15T16:31:24.174002",
+  "count": 113,
   "events": [
-    {
-      "date": "2026-12-14",
-      "time": "10:30pm",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "RBA Assist Gov Kent Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-14",
-      "time": "11:30pm",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "Westpac Consumer Sentiment",
-      "actual": "",
-      "forecast": "",
-      "previous": "-2.7%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "12:01am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "Rightmove HPI m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "-1.8%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "high",
-      "title": "CPI m/m",
-      "actual": "",
-      "forecast": "-0.4%",
-      "previous": "0.2%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "high",
-      "title": "Median CPI y/y",
-      "actual": "",
-      "forecast": "2.1%",
-      "previous": "2.0%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "high",
-      "title": "Trimmed CPI y/y",
-      "actual": "",
-      "forecast": "1.9%",
-      "previous": "1.8%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "Core CPI m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "0.4%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "Manufacturing Sales m/m",
-      "actual": "",
-      "forecast": "2.0%",
-      "previous": "0.0%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "FOMC Member Musalem Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-14",
-      "time": "2:30pm",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "CB Leading Index m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "-0.1%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "4:15pm",
-      "currency": "ALL",
-      "impact": "low",
-      "title": "G20 Meetings",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-14",
-      "time": "4:30am",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Revised Industrial Production m/m",
-      "actual": "",
-      "forecast": "-1.6%",
-      "previous": "-1.6%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "8:00am",
-      "currency": "CHF",
-      "impact": "low",
-      "title": "SECO Consumer Climate",
-      "actual": "",
-      "forecast": "-40",
-      "previous": "-45"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "9:02am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "M2 Money Supply y/y",
-      "actual": "",
-      "forecast": "7.1%",
-      "previous": "7.1%"
-    },
-    {
-      "date": "2026-12-14",
-      "time": "9:02am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "New Loans",
-      "actual": "",
-      "forecast": "220B",
-      "previous": "-100B"
-    },
     {
       "date": "2026-12-15",
       "time": "10:00am",
@@ -364,6 +214,16 @@
     },
     {
       "date": "2026-12-15",
+      "time": "2:13pm",
+      "currency": "NZD",
+      "impact": "low",
+      "title": "GDT Price Index",
+      "actual": "",
+      "forecast": "",
+      "previous": "-3.6%"
+    },
+    {
+      "date": "2026-12-15",
       "time": "3:00pm",
       "currency": "USD",
       "impact": "low",
@@ -371,16 +231,6 @@
       "actual": "",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "3:50pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "GDT Price Index",
-      "actual": "",
-      "forecast": "",
-      "previous": "-3.6%"
     },
     {
       "date": "2026-12-15",
@@ -649,7 +499,7 @@
       "impact": "low",
       "title": "Crude Oil Inventories",
       "actual": "",
-      "forecast": "",
+      "forecast": "2.1M",
       "previous": "2.4M"
     },
     {
