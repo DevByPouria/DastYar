@@ -1,367 +1,7 @@
 {
-  "scraped_at": "2026-12-15T16:31:24.174002",
-  "count": 113,
+  "scraped_at": "2026-12-16T07:54:47.532052",
+  "count": 79,
   "events": [
-    {
-      "date": "2026-12-15",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Industrial Production m/m",
-      "actual": "",
-      "forecast": "-0.1%",
-      "previous": "0.2%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "German ZEW Economic Sentiment",
-      "actual": "",
-      "forecast": "31.5",
-      "previous": "35.6"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "ZEW Economic Sentiment",
-      "actual": "",
-      "forecast": "23.3",
-      "previous": "26.5"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "10:00pm",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "Flash Manufacturing PMI",
-      "actual": "",
-      "forecast": "",
-      "previous": "48.7"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "10:00pm",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "Flash Services PMI",
-      "actual": "",
-      "forecast": "",
-      "previous": "46.2"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "11:30pm",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "MI Leading Index m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "0.0%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Core Machinery Orders m/m",
-      "actual": "",
-      "forecast": "1.6%",
-      "previous": "-0.3%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "11:50pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Trade Balance",
-      "actual": "",
-      "forecast": "-0.78T",
-      "previous": "-0.77T"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "12:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "FOMC Member Bowman Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:15pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "Housing Starts",
-      "actual": "",
-      "forecast": "248K",
-      "previous": "245K"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:15pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "ADP Weekly Employment Change",
-      "actual": "",
-      "forecast": "",
-      "previous": "9.0K"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:30am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "New Home Prices m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "-0.15%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "Wholesale Sales m/m",
-      "actual": "",
-      "forecast": "-1.7%",
-      "previous": "0.7%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "high",
-      "title": "Core PPI m/m",
-      "actual": "",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "high",
-      "title": "PPI m/m",
-      "actual": "",
-      "forecast": "-0.1%",
-      "previous": "0.3%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Empire State Manufacturing Index",
-      "actual": "",
-      "forecast": "10.4",
-      "previous": "7.8"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "2:00am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Fixed Asset Investment ytd/y",
-      "actual": "",
-      "forecast": "-8.4%",
-      "previous": "-8.1%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "2:00am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Industrial Production y/y",
-      "actual": "",
-      "forecast": "5.0%",
-      "previous": "4.8%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "2:00am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "NBS Press Conference",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "2:00am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Retail Sales y/y",
-      "actual": "",
-      "forecast": "0.8%",
-      "previous": "0.4%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "2:00am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Unemployment Rate",
-      "actual": "",
-      "forecast": "5.1%",
-      "previous": "5.1%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "2:13pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "GDT Price Index",
-      "actual": "",
-      "forecast": "",
-      "previous": "-3.6%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "3:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "FOMC Member Bowman Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "4:15pm",
-      "currency": "ALL",
-      "impact": "low",
-      "title": "G20 Meetings",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "6:15pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "FOMC Member Williams Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "German WPI m/m",
-      "actual": "",
-      "forecast": "0.5%",
-      "previous": "0.4%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:00am",
-      "currency": "GBP",
-      "impact": "high",
-      "title": "Unemployment Rate",
-      "actual": "",
-      "forecast": "4.6%",
-      "previous": "4.6%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:00am",
-      "currency": "GBP",
-      "impact": "medium",
-      "title": "Average Earnings Index 3m/y",
-      "actual": "",
-      "forecast": "3.4%",
-      "previous": "3.6%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:00am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "Claimant Count Change",
-      "actual": "",
-      "forecast": "25.3K",
-      "previous": "33.2K"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:00am",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "HMRC Payrolls Change",
-      "actual": "",
-      "forecast": "-10K",
-      "previous": "-34K"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:20pm",
-      "currency": "CAD",
-      "impact": "medium",
-      "title": "BOC Gov Macklem Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "7:30am",
-      "currency": "CHF",
-      "impact": "low",
-      "title": "PPI m/m",
-      "actual": "",
-      "forecast": "0.4%",
-      "previous": "0.9%"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "8:00pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "Westpac Consumer Sentiment",
-      "actual": "",
-      "forecast": "",
-      "previous": "89.5"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "9:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "TIC Long-Term Purchases",
-      "actual": "",
-      "forecast": "164.2B",
-      "previous": "155.3B"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "9:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "API Weekly Statistical Bulletin",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-15",
-      "time": "9:45pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "Current Account",
-      "actual": "",
-      "forecast": "-9.14B",
-      "previous": "-1.67B"
-    },
     {
       "date": "2026-12-16",
       "time": "10:00am",
@@ -381,6 +21,16 @@
       "actual": "",
       "forecast": "-5.2B",
       "previous": "-8.7B"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "12:02am",
+      "currency": "AUD",
+      "impact": "low",
+      "title": "MI Leading Index m/m",
+      "actual": "",
+      "forecast": "",
+      "previous": "0.0%"
     },
     {
       "date": "2026-12-16",
@@ -469,7 +119,7 @@
       "impact": "low",
       "title": "Flash Services PMI",
       "actual": "",
-      "forecast": "54.4",
+      "forecast": "54.5",
       "previous": "54.7"
     },
     {
@@ -489,7 +139,7 @@
       "impact": "low",
       "title": "NAHB Housing Market Index",
       "actual": "",
-      "forecast": "26",
+      "forecast": "25",
       "previous": "25"
     },
     {
@@ -744,6 +394,16 @@
     },
     {
       "date": "2026-12-17",
+      "time": "12:00pm",
+      "currency": "GBP",
+      "impact": "low",
+      "title": "BOE Inflation Letter",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-17",
       "time": "12:30am",
       "currency": "AUD",
       "impact": "high",
@@ -809,7 +469,7 @@
       "impact": "low",
       "title": "NHPI m/m",
       "actual": "",
-      "forecast": "",
+      "forecast": "-0.1%",
       "previous": "-0.2%"
     },
     {
@@ -889,7 +549,7 @@
       "impact": "low",
       "title": "Pending Home Sales m/m",
       "actual": "",
-      "forecast": "-0.1%",
+      "forecast": "0.2%",
       "previous": "-4.7%"
     },
     {
@@ -899,7 +559,7 @@
       "impact": "low",
       "title": "Natural Gas Storage",
       "actual": "",
-      "forecast": "",
+      "forecast": "-43B",
       "previous": "-23B"
     },
     {
@@ -1019,7 +679,7 @@
       "impact": "low",
       "title": "Current Account",
       "actual": "",
-      "forecast": "-327B",
+      "forecast": "-328B",
       "previous": "-246B"
     },
     {
