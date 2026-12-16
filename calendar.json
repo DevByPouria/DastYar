@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T07:54:47.532052",
+  "scraped_at": "2026-12-16T18:44:59.695255",
   "count": 79,
   "events": [
     {
@@ -409,7 +409,7 @@
       "impact": "high",
       "title": "Employment Change",
       "actual": "",
-      "forecast": "23.0K",
+      "forecast": "21.5K",
       "previous": "-43.5K"
     },
     {
@@ -589,7 +589,7 @@
       "impact": "low",
       "title": "German ifo Business Climate",
       "actual": "",
-      "forecast": "90.7",
+      "forecast": "90.9",
       "previous": "90.6"
     },
     {
