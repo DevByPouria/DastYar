@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-17T14:09:34.558442",
-  "count": 48,
+  "scraped_at": "2026-12-17T19:36:27.915955",
+  "count": 47,
   "events": [
     {
       "date": "2026-12-17",
@@ -221,16 +221,6 @@
       "actual": "",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "2:35pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "NHPI m/m",
-      "actual": "",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
     },
     {
       "date": "2026-12-17",
