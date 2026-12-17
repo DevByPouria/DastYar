@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T06:57:50.161733",
+  "scraped_at": "2026-12-17T14:09:34.558442",
   "count": 48,
   "events": [
     {
@@ -157,16 +157,6 @@
       "time": "1:30pm",
       "currency": "CAD",
       "impact": "low",
-      "title": "NHPI m/m",
-      "actual": "",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
       "title": "RMPI m/m",
       "actual": "",
       "forecast": "-2.3%",
@@ -231,6 +221,16 @@
       "actual": "",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "date": "2026-12-17",
+      "time": "2:35pm",
+      "currency": "CAD",
+      "impact": "low",
+      "title": "NHPI m/m",
+      "actual": "",
+      "forecast": "-0.1%",
+      "previous": "-0.2%"
     },
     {
       "date": "2026-12-17",
