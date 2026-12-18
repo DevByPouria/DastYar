@@ -1,297 +1,7 @@
 {
-  "scraped_at": "2026-12-17T23:26:31.447747",
-  "count": 47,
+  "scraped_at": "2026-12-18T04:39:39.337195",
+  "count": 18,
   "events": [
-    {
-      "date": "2026-12-17",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Final Core CPI y/y",
-      "actual": "",
-      "forecast": "2.4%",
-      "previous": "2.4%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "Final CPI y/y",
-      "actual": "",
-      "forecast": "3.7%",
-      "previous": "3.7%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "11:15am",
-      "currency": "EUR",
-      "impact": "medium",
-      "title": "EU Economic Summit",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "11:30pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "National Core CPI y/y",
-      "actual": "",
-      "forecast": "2.6%",
-      "previous": "2.2%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00am",
-      "currency": "AUD",
-      "impact": "low",
-      "title": "MI Inflation Expectations",
-      "actual": "",
-      "forecast": "",
-      "previous": "5.3%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00pm",
-      "currency": "GBP",
-      "impact": "high",
-      "title": "Monetary Policy Summary",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00pm",
-      "currency": "GBP",
-      "impact": "high",
-      "title": "MPC Official Bank Rate Votes",
-      "actual": "",
-      "forecast": "5-0-4",
-      "previous": "9-0-0"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00pm",
-      "currency": "GBP",
-      "impact": "high",
-      "title": "Official Bank Rate",
-      "actual": "",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00pm",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "BOE Inflation Letter",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:30am",
-      "currency": "AUD",
-      "impact": "high",
-      "title": "Employment Change",
-      "actual": "",
-      "forecast": "21.5K",
-      "previous": "-43.5K"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:30am",
-      "currency": "AUD",
-      "impact": "high",
-      "title": "Unemployment Rate",
-      "actual": "",
-      "forecast": "4.9%",
-      "previous": "4.9%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:15pm",
-      "currency": "EUR",
-      "impact": "high",
-      "title": "Main Refinancing Rate",
-      "actual": "",
-      "forecast": "2.90%",
-      "previous": "2.65%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:15pm",
-      "currency": "EUR",
-      "impact": "high",
-      "title": "Monetary Policy Statement",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "Foreign Securities Purchases",
-      "actual": "",
-      "forecast": "15.48B",
-      "previous": "19.46B"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "IPPI m/m",
-      "actual": "",
-      "forecast": "-0.1%",
-      "previous": "0.3%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "CAD",
-      "impact": "low",
-      "title": "RMPI m/m",
-      "actual": "",
-      "forecast": "-2.3%",
-      "previous": "-1.0%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "medium",
-      "title": "Philly Fed Manufacturing Index",
-      "actual": "",
-      "forecast": "12.3",
-      "previous": "6.3"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Building Permits",
-      "actual": "",
-      "forecast": "1.31M",
-      "previous": "1.30M"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Housing Starts",
-      "actual": "",
-      "forecast": "1.26M",
-      "previous": "1.31M"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Import Prices m/m",
-      "actual": "",
-      "forecast": "-0.4%",
-      "previous": "1.1%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Unemployment Claims",
-      "actual": "",
-      "forecast": "195K",
-      "previous": "193K"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "1:45pm",
-      "currency": "EUR",
-      "impact": "high",
-      "title": "ECB Press Conference",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "3:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Pending Home Sales m/m",
-      "actual": "",
-      "forecast": "0.2%",
-      "previous": "-4.7%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "3:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Natural Gas Storage",
-      "actual": "",
-      "forecast": "-43B",
-      "previous": "-23B"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "7:00pm",
-      "currency": "GBP",
-      "impact": "low",
-      "title": "MPC Member Mann Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "8:00am",
-      "currency": "CHF",
-      "impact": "low",
-      "title": "SECO Economic Forecasts",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-17",
-      "time": "9:00am",
-      "currency": "EUR",
-      "impact": "low",
-      "title": "German ifo Business Climate",
-      "actual": "",
-      "forecast": "90.9",
-      "previous": "90.6"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "9:45pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "FPI m/m",
-      "actual": "",
-      "forecast": "",
-      "previous": "-0.4%"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "9:45pm",
-      "currency": "NZD",
-      "impact": "low",
-      "title": "Trade Balance",
-      "actual": "",
-      "forecast": "-1630M",
-      "previous": "-2772M"
-    },
     {
       "date": "2026-12-18",
       "time": "11:00am",
@@ -374,6 +84,26 @@
     },
     {
       "date": "2026-12-18",
+      "time": "2:53am",
+      "currency": "JPY",
+      "impact": "high",
+      "title": "BOJ Policy Rate",
+      "actual": "",
+      "forecast": "<1.50%",
+      "previous": "<1.25%"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "2:53am",
+      "currency": "JPY",
+      "impact": "high",
+      "title": "Monetary Policy Statement",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-18",
       "time": "3:00pm",
       "currency": "USD",
       "impact": "medium",
@@ -401,26 +131,6 @@
       "actual": "",
       "forecast": "-0.1%",
       "previous": "-0.3%"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "3:30am",
-      "currency": "JPY",
-      "impact": "high",
-      "title": "BOJ Policy Rate",
-      "actual": "",
-      "forecast": "<1.50%",
-      "previous": "<1.25%"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "3:30am",
-      "currency": "JPY",
-      "impact": "high",
-      "title": "Monetary Policy Statement",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
     },
     {
       "date": "2026-12-18",
