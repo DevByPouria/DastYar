@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22T11:10:00.610256",
-  "count": 43,
+  "scraped_at": "2026-12-22T18:57:26.112338",
+  "count": 44,
   "events": [
     {
       "date": "2026-12-22",
@@ -199,7 +199,7 @@
       "impact": "low",
       "title": "Durable Goods Orders m/m",
       "actual": "",
-      "forecast": "-0.5%",
+      "forecast": "-0.7%",
       "previous": "0.2%"
     },
     {
@@ -239,7 +239,7 @@
       "impact": "low",
       "title": "Crude Oil Inventories",
       "actual": "",
-      "forecast": "",
+      "forecast": "-0.9M",
       "previous": "-2.1M"
     },
     {
@@ -249,7 +249,7 @@
       "impact": "low",
       "title": "Natural Gas Storage",
       "actual": "",
-      "forecast": "",
+      "forecast": "-100B",
       "previous": "-55B"
     },
     {
@@ -261,6 +261,16 @@
       "actual": "",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "date": "2026-12-23",
+      "time": "7:00am",
+      "currency": "EUR",
+      "impact": "low",
+      "title": "German Import Prices m/m",
+      "actual": "",
+      "forecast": "-0.4%",
+      "previous": "1.8%"
     },
     {
       "date": "2026-12-23",
