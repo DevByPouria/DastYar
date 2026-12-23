@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T05:24:56.611253",
+  "scraped_at": "2026-12-23T13:22:47.872746",
   "count": 31,
   "events": [
     {
@@ -144,16 +144,6 @@
     },
     {
       "date": "2026-12-23",
-      "time": "7:02am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Foreign Direct Investment ytd/y",
-      "actual": "",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
-      "date": "2026-12-23",
       "time": "9:00am",
       "currency": "CHF",
       "impact": "low",
@@ -201,6 +191,16 @@
       "actual": "",
       "forecast": "190K",
       "previous": "181K"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "7:02am",
+      "currency": "CNY",
+      "impact": "low",
+      "title": "Foreign Direct Investment ytd/y",
+      "actual": "",
+      "forecast": "",
+      "previous": "-2.4%"
     },
     {
       "date": "2026-12-24",
