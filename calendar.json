@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T13:22:47.872746",
+  "scraped_at": "2026-12-23T19:50:36.338796",
   "count": 31,
   "events": [
     {
@@ -94,6 +94,16 @@
     },
     {
       "date": "2026-12-23",
+      "time": "1:30pm",
+      "currency": "USD",
+      "impact": "low",
+      "title": "Unemployment Claims",
+      "actual": "",
+      "forecast": "190K",
+      "previous": "181K"
+    },
+    {
+      "date": "2026-12-23",
       "time": "3:00pm",
       "currency": "USD",
       "impact": "low",
@@ -181,16 +191,6 @@
       "actual": "",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "date": "2026-12-24",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Unemployment Claims",
-      "actual": "",
-      "forecast": "190K",
-      "previous": "181K"
     },
     {
       "date": "2026-12-24",
