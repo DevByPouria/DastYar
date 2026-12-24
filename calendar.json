@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T00:02:02.007120",
+  "scraped_at": "2026-12-24T07:11:06.010906",
   "count": 15,
   "events": [
     {
@@ -24,23 +24,13 @@
     },
     {
       "date": "2026-12-24",
-      "time": "1:05am",
+      "time": "3:44am",
       "currency": "JPY",
       "impact": "high",
       "title": "BOJ Gov Ueda Speaks",
       "actual": "",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "date": "2026-12-24",
-      "time": "7:02am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Foreign Direct Investment ytd/y",
-      "actual": "",
-      "forecast": "",
-      "previous": "-2.4%"
     },
     {
       "date": "2026-12-24",
@@ -121,6 +111,16 @@
       "actual": "",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "date": "2026-12-25",
+      "time": "7:02am",
+      "currency": "CNY",
+      "impact": "low",
+      "title": "Foreign Direct Investment ytd/y",
+      "actual": "",
+      "forecast": "",
+      "previous": "-2.4%"
     },
     {
       "date": "2026-12-25",
