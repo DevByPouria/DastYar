@@ -1,67 +1,7 @@
 {
-  "scraped_at": "2026-12-24T21:09:38.381229",
-  "count": 15,
+  "scraped_at": "2026-12-25T02:15:57.928646",
+  "count": 9,
   "events": [
-    {
-      "date": "2026-12-24",
-      "time": "11:30pm",
-      "currency": "JPY",
-      "impact": "medium",
-      "title": "Tokyo Core CPI y/y",
-      "actual": "",
-      "forecast": "3.2%",
-      "previous": "2.9%"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "11:30pm",
-      "currency": "JPY",
-      "impact": "low",
-      "title": "Unemployment Rate",
-      "actual": "",
-      "forecast": "2.4%",
-      "previous": "2.4%"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "3:44am",
-      "currency": "JPY",
-      "impact": "high",
-      "title": "BOJ Gov Ueda Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-24",
-      "time": "7:02am",
-      "currency": "EUR",
-      "impact": "holiday",
-      "title": "German Bank Holiday",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-24",
-      "time": "8:00pm",
-      "currency": "NZD",
-      "impact": "holiday",
-      "title": "Bank Holiday",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-24",
-      "time": "9:00pm",
-      "currency": "AUD",
-      "impact": "holiday",
-      "title": "Bank Holiday",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "date": "2026-12-25",
       "time": "1:00pm",
