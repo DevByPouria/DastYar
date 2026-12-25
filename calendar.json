@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-25T10:01:10.238504",
+  "scraped_at": "2026-12-25T17:31:36.996181",
   "count": 9,
   "events": [
     {
@@ -55,16 +55,6 @@
     {
       "date": "2026-12-25",
       "time": "7:02am",
-      "currency": "CNY",
-      "impact": "low",
-      "title": "Foreign Direct Investment ytd/y",
-      "actual": "",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "7:02am",
       "currency": "EUR",
       "impact": "holiday",
       "title": "German Bank Holiday",
@@ -91,6 +81,16 @@
       "actual": "",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "date": "2026-12-25",
+      "time": "9:00am",
+      "currency": "CNY",
+      "impact": "low",
+      "title": "Foreign Direct Investment ytd/y",
+      "actual": "",
+      "forecast": "",
+      "previous": "-2.4%"
     }
   ]
 }
