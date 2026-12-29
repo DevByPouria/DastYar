@@ -1,57 +1,7 @@
 {
-  "scraped_at": "2026-12-28T15:56:01.754408",
-  "count": 33,
+  "scraped_at": "2026-12-29T00:32:58.728878",
+  "count": 28,
   "events": [
-    {
-      "date": "2026-12-28",
-      "time": "1:00pm",
-      "currency": "CAD",
-      "impact": "holiday",
-      "title": "Bank Holiday",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-28",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Goods Trade Balance",
-      "actual": "",
-      "forecast": "-145.7B",
-      "previous": "-149.5B"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "1:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "Prelim Wholesale Inventories m/m",
-      "actual": "",
-      "forecast": "0.5%",
-      "previous": "0.9%"
-    },
-    {
-      "date": "2026-12-28",
-      "time": "2:30pm",
-      "currency": "USD",
-      "impact": "medium",
-      "title": "President Trump Speaks",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "date": "2026-12-28",
-      "time": "8:00am",
-      "currency": "GBP",
-      "impact": "holiday",
-      "title": "Bank Holiday",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "date": "2026-12-29",
       "time": "2:00pm",
@@ -89,7 +39,7 @@
       "impact": "low",
       "title": "Chicago PMI",
       "actual": "",
-      "forecast": "56.1",
+      "forecast": "56.2",
       "previous": "57.4"
     },
     {
@@ -109,7 +59,7 @@
       "impact": "low",
       "title": "Nationwide HPI m/m",
       "actual": "",
-      "forecast": "",
+      "forecast": "-0.1%",
       "previous": "-0.2%"
     },
     {
@@ -179,7 +129,7 @@
       "impact": "low",
       "title": "Manufacturing PMI",
       "actual": "",
-      "forecast": "49.3",
+      "forecast": "49.4",
       "previous": "49.4"
     },
     {
@@ -199,7 +149,7 @@
       "impact": "low",
       "title": "Unemployment Claims",
       "actual": "",
-      "forecast": "189K",
+      "forecast": "188K",
       "previous": "181K"
     },
     {
