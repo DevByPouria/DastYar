@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T07:57:23.957420",
+  "scraped_at": "2026-12-29T16:24:48.266838",
   "count": 28,
   "events": [
     {
@@ -49,7 +49,7 @@
       "impact": "low",
       "title": "Crude Oil Inventories",
       "actual": "",
-      "forecast": "",
+      "forecast": "-0.5M",
       "previous": "0.8M"
     },
     {
