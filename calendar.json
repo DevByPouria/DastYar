@@ -1,37 +1,7 @@
 {
-  "scraped_at": "2026-12-29T22:37:14.291266",
-  "count": 28,
+  "scraped_at": "2026-12-30T03:19:53.945664",
+  "count": 25,
   "events": [
-    {
-      "date": "2026-12-29",
-      "time": "2:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "HPI m/m",
-      "actual": "",
-      "forecast": "0.1%",
-      "previous": "0.0%"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "2:00pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "S&P/CS Composite-20 HPI y/y",
-      "actual": "",
-      "forecast": "2.4%",
-      "previous": "2.6%"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "9:30pm",
-      "currency": "USD",
-      "impact": "low",
-      "title": "API Weekly Statistical Bulletin",
-      "actual": "",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "date": "2026-12-30",
       "time": "2:45pm",
@@ -49,7 +19,7 @@
       "impact": "low",
       "title": "Crude Oil Inventories",
       "actual": "",
-      "forecast": "-0.5M",
+      "forecast": "0.5M",
       "previous": "0.8M"
     },
     {
@@ -159,7 +129,7 @@
       "impact": "low",
       "title": "Natural Gas Storage",
       "actual": "",
-      "forecast": "",
+      "forecast": "-92B",
       "previous": "-101B"
     },
     {
